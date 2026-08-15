@@ -1,3 +1,5 @@
+
+
 # Rust ADK(Agent Development Kit)
 
 A Rust implementation of the ADK(Agent Development Kit), providing a framework for building AI agents that can use tools and interact with language models.
@@ -21,7 +23,7 @@ adk = "0.2.1"
 
 ## Quick Start
 
-Here's a simple example of creating an agent with custom tools(more examples in the `crates/adk/examples` directory):
+Here's a simple example of creating an agent with custom tools(more examples in the `examples` directory):
 
 ```rust
 use adk::agent::AgentBuilder;
@@ -179,4 +181,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details. 
+This project is licensed under the MIT License - see the LICENSE file for details.
